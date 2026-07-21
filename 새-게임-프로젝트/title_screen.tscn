@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://cup8kuo3mglnj"]
+
+[ext_resource type="Texture2D" uid="uid://cbfnu1v8c340k" path="res://startimage.jpg" id="1_v6p8y"]
+
+[node name="TitleScreen" type="Control" unique_id=862440165]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=324605611]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_v6p8y")
+expand_mode = 1
+stretch_mode = 6
